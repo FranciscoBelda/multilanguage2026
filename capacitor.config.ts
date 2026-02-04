@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'io.ionic.starter',
+  appId: 'app.fran.belda.multilanguage',
   appName: '03-multilanguage',
   webDir: 'www'
 };
